@@ -1,0 +1,13 @@
+# Firebase credentials
+backend/firebase/serviceAccountKey.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Docker artifacts
+*.tar
+*.log
+
+# VSCode settings
+.vscode/
