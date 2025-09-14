@@ -1,0 +1,6 @@
+flask
+firebase-admin
+kivy
+buildozer
+cython
+python-for-android
